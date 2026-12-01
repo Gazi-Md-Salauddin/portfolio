@@ -1,62 +1,317 @@
+
 [
   {
     "id": 1,
     "title": "Fitora",
-    "subtitle": "Fitness planner platform",
+    "subtitle": "Fitness Planner Platform",
     "image": "/images/fitora.png",
     "description": "Fitora is a modern fitness planner platform that helps users set fitness goals, plan and track workouts, calculate BMI and calorie requirements, monitor progress, and manage their fitness journey through an organized and user-friendly interface.",
     "live": "https://fitora-fitness.vercel.app",
     "code": "https://github.com/Developer-Moy/Fitora",
-    "technologies": ["Next.js", "Typescript", "Express.js", "Node.js", "JavaScript", "MongoDB", "Mongoose", "BetterAuth", "Tailwind"]
+    "technologies": [
+      "Next.js",
+      "TypeScript",
+      "Express.js",
+      "Node.js",
+      "JavaScript",
+      "MongoDB",
+      "Mongoose",
+      "Better Auth",
+      "Tailwind CSS"
+    ],
+    "keyFeatures": [
+      {
+        "title": "Personalized Fitness Goals",
+        "description": "Set personal fitness goals and organize workout routines based on individual fitness targets.",
+        "icon": "Target"
+      },
+      {
+        "title": "Workout Planning & Tracking",
+        "description": "Plan workout sessions and track daily exercise activities to maintain consistency.",
+        "icon": "Dumbbell"
+      },
+      {
+        "title": "BMI Calculator",
+        "description": "Calculate Body Mass Index to understand body weight categories.",
+        "icon": "Calculator"
+      },
+      {
+        "title": "Daily Calorie Calculator",
+        "description": "Calculate daily calorie requirements to support personal fitness goals.",
+        "icon": "Flame"
+      },
+      {
+        "title": "Fitness Progress Monitoring",
+        "description": "Monitor fitness progress and keep track of personal fitness activities.",
+        "icon": "ChartNoAxesCombined"
+      },
+      {
+        "title": "User Authentication",
+        "description": "Provide secure user authentication for accessing personalized fitness features.",
+        "icon": "ShieldCheck"
+      }
+    ]
   },
   {
     "id": 2,
-    "title": "Travelo",
-    "subtitle": "Online ticket booking platform",
-    "image": "/images/traveloImg.png",
-    "description": "Travelo is a full-stack online ticket booking platform that allows users to search, book, and manage travel tickets with ease. It features secure authentication, responsive design, real-time booking management, and a modern user interface. The project was built to practice full-stack development using Next.js, Express.js, MongoDB, and BetterAuth while focusing on performance, scalability, and user experience.",
-    "live": "https://travelo-dun-two.vercel.app",
-    "code": "https://github.com/Gazi-Md-Salauddin/travelo",
-    "technologies": ["Next.js", "Express.js", "Node.js", "JavaScript", "MongoDB", "BetterAuth", "Stripe", "Tailwind"]
+    "title": "CivicPulse",
+    "subtitle": "Advanced Smart City Infrastructure Management Platform",
+    "image": "/images/civicpulse.png",
+    "description": "CivicPulse is a full-stack Smart City Infrastructure Management Platform designed to improve urban service delivery and citizen engagement. It enables citizens to report infrastructure issues, track complaint progress, and stay informed about resolutions. Administrators and department managers can manage departments, assign maintenance tasks, monitor workflows, and analyze city infrastructure issues through a centralized dashboard.",
+    "live": "https://civicpulse-teal-nine.vercel.app",
+    "code": "https://github.com/Gazi-Md-Salauddin/CivicPulse",
+    "technologies": [
+      "Next.js",
+      "Express.js",
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Neon",
+      "Leaflet",
+      "Cloudinary",
+      "Better Auth",
+      "JWT",
+      "Tailwind CSS"
+    ],
+    "keyFeatures": [
+      {
+        "title": "Citizen Issue Reporting",
+        "description": "Allow citizens to report urban infrastructure problems with descriptions, images, and location details.",
+        "icon": "FilePlus2"
+      },
+      {
+        "title": "Issue Status Tracking",
+        "description": "Track reported issues through different stages, from submission to resolution.",
+        "icon": "Activity"
+      },
+      {
+        "title": "Role-Based Access Control",
+        "description": "Provide dedicated access and dashboards for Admins, Department Managers, Maintenance Staff, and Citizens.",
+        "icon": "ShieldCheck"
+      },
+      {
+        "title": "Department Management",
+        "description": "Manage city departments and coordinate issue assignments between departments.",
+        "icon": "Building2"
+      },
+      {
+        "title": "Maintenance Task Management",
+        "description": "Assign maintenance tasks to staff and monitor their work progress.",
+        "icon": "ClipboardCheck"
+      },
+      {
+        "title": "Interactive Maps",
+        "description": "Display reported infrastructure issues and their geographical locations using interactive maps.",
+        "icon": "MapPin"
+      },
+      {
+        "title": "Work History Management",
+        "description": "Maintain records of completed maintenance tasks and previous work activities.",
+        "icon": "History"
+      },
+      {
+        "title": "Issue Analytics",
+        "description": "Monitor infrastructure issue statistics and gain insights through centralized dashboards.",
+        "icon": "ChartNoAxesCombined"
+      },
+      {
+        "title": "Maintenance Completion Updates",
+        "description": "Update maintenance progress with work notes and completion photos.",
+        "icon": "Camera"
+      }
+    ]
   },
   {
     "id": 3,
-    "title": "Pethaven",
-    "subtitle": "Pet adoption platform",
-    "image": "/images/pethaven.jpg",
-    "description": "PetHaven is a full-stack pet adoption platform designed to connect pet owners with potential adopters. Users can browse available pets, submit adoption requests, and manage their own listings. The platform includes secure authentication, role-based features, and a responsive interface. This project helped me strengthen my skills in Next.js, Express.js, MongoDB, BetterAuth, and building real-world CRUD applications.",
-    "live": "https://pethaven-woad.vercel.app",
-    "code": "https://github.com/Gazi-Md-Salauddin/pethaven",
-    "technologies": ["Next.js", "Express.js","Node.js", "MongoDB", "Javascript","BetterAuth", "JWT", "HeroUI", "Tailwind"]
+    "title": "Travelo",
+    "subtitle": "Online Ticket Booking Platform",
+    "image": "/images/traveloImg.png",
+    "description": "Travelo is a full-stack online ticket booking platform that allows users to search, book, and manage travel tickets with ease. It features secure authentication, responsive design, booking management, and a modern user interface. The project was built using Next.js, Express.js, MongoDB, and Better Auth while focusing on performance, scalability, and user experience.",
+    "live": "https://travelo-dun-two.vercel.app",
+    "code": "https://github.com/Gazi-Md-Salauddin/travelo",
+    "technologies": [
+      "Next.js",
+      "Express.js",
+      "Node.js",
+      "JavaScript",
+      "MongoDB",
+      "Better Auth",
+      "Stripe",
+      "Tailwind CSS"
+    ],
+    "keyFeatures": [
+      {
+        "title": "Multi-Transport Booking",
+        "description": "Explore and book tickets for different transportation options, including buses, trains, and flights.",
+        "icon": "Ticket"
+      },
+      {
+        "title": "Travel Search",
+        "description": "Search for available travel options based on journey details.",
+        "icon": "Search"
+      },
+      {
+        "title": "Secure Authentication",
+        "description": "Authenticate users and provide personalized access to booking features.",
+        "icon": "ShieldCheck"
+      },
+      {
+        "title": "Online Payment Integration",
+        "description": "Integrate Stripe to support online ticket payment processing.",
+        "icon": "CreditCard"
+      },
+      {
+        "title": "Booking Management",
+        "description": "Manage travel bookings and access booking information.",
+        "icon": "ClipboardList"
+      },
+      {
+        "title": "Booking Status Tracking",
+        "description": "Track booking progress and view ticket statuses.",
+        "icon": "Activity"
+      },
+      {
+        "title": "Booking History",
+        "description": "View previous and upcoming travel bookings in one place.",
+        "icon": "History"
+      },
+      {
+        "title": "Responsive Interface",
+        "description": "Access the booking platform through a responsive and user-friendly interface.",
+        "icon": "MonitorSmartphone"
+      }
+    ]
   },
   {
     "id": 4,
     "title": "DigiTools-Platform",
-    "subtitle": "Buying digital tools",
+    "subtitle": "Digital Tools Marketplace",
     "image": "/images/digitools.jpg",
-    "description": "DigiTools Platform is a digital marketplace where users can explore and purchase various digital tools and resources. The project focuses on creating a clean, responsive, and user-friendly shopping experience. It was developed to improve my frontend development skills using JavaScript, Tailwind CSS, and DaisyUI while practicing modern UI design principles.",
+    "description": "DigiTools Platform is a digital marketplace where users can explore and purchase various digital tools and resources. The project focuses on creating a clean, responsive, and user-friendly shopping experience. It was developed to improve frontend development skills using JavaScript, Tailwind CSS, and DaisyUI while practicing modern UI design principles.",
     "live": "https://digitools-platform1.netlify.app",
     "code": "https://github.com/Gazi-Md-Salauddin/digiTools-Platform",
-    "technologies": ["Next.js", "JavaScript", "DaisyUI", "Tailwind"]
+    "technologies": [
+      "Next.js",
+      "JavaScript",
+      "DaisyUI",
+      "Tailwind CSS"
+    ],
+    "keyFeatures": [
+      {
+        "title": "Digital Product Browsing",
+        "description": "Explore a collection of digital tools and resources through an organized marketplace.",
+        "icon": "LayoutGrid"
+      },
+      {
+        "title": "Product Discovery",
+        "description": "Discover different digital products through a user-friendly browsing experience.",
+        "icon": "Search"
+      },
+      {
+        "title": "Digital Product Purchasing",
+        "description": "Explore and purchase available digital tools and resources.",
+        "icon": "ShoppingCart"
+      },
+      {
+        "title": "Modern UI Design",
+        "description": "Experience a clean interface built with Tailwind CSS and DaisyUI.",
+        "icon": "Palette"
+      },
+      {
+        "title": "Responsive Layout",
+        "description": "Browse the marketplace across different screen sizes and devices.",
+        "icon": "MonitorSmartphone"
+      }
+    ]
   },
   {
     "id": 5,
     "title": "SkillSphere",
-    "subtitle": "Online learning platform",
+    "subtitle": "Online Learning Platform",
     "image": "/images/skillsphere.jpg",
-    "description": "SkillSphere is an online learning platform where users can discover courses and enhance their skills through an intuitive interface. The application includes user authentication, course management, and a responsive design. This project allowed me to gain practical experience with Next.js, MongoDB, BetterAuth, and building scalable web applications.",
+    "description": "SkillSphere is an online learning platform where users can discover courses and enhance their skills through an intuitive interface. The application includes user authentication, course management, and a responsive design. This project provided practical experience with Next.js, MongoDB, Better Auth, and building scalable web applications.",
     "live": "https://skill-sphere-virid.vercel.app",
     "code": "https://github.com/Gazi-Md-Salauddin/skill-sphere",
-    "technologies": ["Next.js", "Javascript", "Mongodb", "BetterAuth", "Tailwind"]
+    "technologies": [
+      "Next.js",
+      "JavaScript",
+      "MongoDB",
+      "Better Auth",
+      "Tailwind CSS"
+    ],
+    "keyFeatures": [
+      {
+        "title": "Course Discovery",
+        "description": "Explore available courses and discover learning opportunities.",
+        "icon": "Search"
+      },
+      {
+        "title": "Course Management",
+        "description": "Organize and manage course-related information.",
+        "icon": "BookOpen"
+      },
+      {
+        "title": "User Authentication",
+        "description": "Provide authenticated access to platform features.",
+        "icon": "ShieldCheck"
+      },
+      {
+        "title": "Course Browsing",
+        "description": "Browse course information through an organized interface.",
+        "icon": "Library"
+      },
+      {
+        "title": "Responsive Learning Interface",
+        "description": "Access the learning platform through different screen sizes and devices.",
+        "icon": "MonitorSmartphone"
+      }
+    ]
   },
   {
     "id": 6,
     "title": "KeenKeeper",
-    "subtitle": "Keep your friendship alive",
+    "subtitle": "Keep Your Friendship Alive",
     "image": "/images/keenkeeper.jpg",
     "description": "KeenKeeper is a friendship management application that helps users stay connected with friends by organizing important dates and personal information. The project features a clean interface, responsive design, and an easy-to-use experience. It was created to practice React, JavaScript, Tailwind CSS, and efficient state management while solving a real-world problem.",
     "live": "https://keen-keeper-rouge-psi.vercel.app",
     "code": "https://github.com/Gazi-Md-Salauddin/keen-keeper",
-    "technologies": ["React", "Javascript", "DaisyUI", "Tailwind"]
+    "technologies": [
+      "React",
+      "JavaScript",
+      "DaisyUI",
+      "Tailwind CSS"
+    ],
+    "keyFeatures": [
+      {
+        "title": "Friend Information Management",
+        "description": "Organize and manage personal information about friends.",
+        "icon": "Users"
+      },
+      {
+        "title": "Important Date Organization",
+        "description": "Keep track of important dates to remember meaningful occasions.",
+        "icon": "CalendarDays"
+      },
+      {
+        "title": "Friendship Management",
+        "description": "Keep friendship-related information organized in one place.",
+        "icon": "Heart"
+      },
+      {
+        "title": "Personal Information Tracking",
+        "description": "Maintain useful details about friends for easy reference.",
+        "icon": "Contact"
+      },
+      {
+        "title": "User-Friendly Interface",
+        "description": "Manage friendship information through a simple and intuitive interface.",
+        "icon": "LayoutDashboard"
+      },
+      {
+        "title": "Responsive Design",
+        "description": "Use the application across different screen sizes and devices.",
+        "icon": "MonitorSmartphone"
+      }
+    ]
   }
 ]

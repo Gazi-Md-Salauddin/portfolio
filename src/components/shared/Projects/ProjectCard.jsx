@@ -19,6 +19,16 @@ const projects = [
   },
   {
     id: 2,
+    title: "CivicPulse",
+    subtitle: "Advanced Smart City Infrastructure Management Platform",
+    image: "/images/civicpulse.png",
+    description: "CivicPulse is a full-stack Smart City Infrastructure Management Platform designed to improve urban service delivery and citizen engagement. It enables citizens to report infrastructure issues, track complaint progress, and stay informed about resolutions. Administrators and department managers can manage departments, assign maintenance tasks, monitor workflows, and analyze city infrastructure issues through a centralized dashboard.",
+    live: "https://civicpulse-teal-nine.vercel.app",
+    code: "https://github.com/Gazi-Md-Salauddin/CivicPulse",
+    technologies: ["Next.js", "Express.js", "Node.js", "TypeScript", "PostgreSQL", "Leaflet", "Cloudinary", "BetterAuth", "Tailwind"]
+  },
+  {
+    id: 3,
     title: "Travelo",
     subtitle: "Online ticket booking platform",
     image: "/images/traveloImg.png",
@@ -26,16 +36,6 @@ const projects = [
     live: "https://travelo-dun-two.vercel.app",
     code: "https://github.com/Gazi-Md-Salauddin/travelo",
     technologies: ["Next.js", "Express.js", "Node.js", "JavaScript", "MongoDB", "BetterAuth", "Stripe", "Tailwind"]
-  },
-  {
-    id: 3,
-    title: "Pethaven",
-    subtitle: "Pet adoption platform",
-    image: "/images/pethaven.jpg",
-    description: "PetHaven is a full-stack pet adoption platform designed to connect pet owners with potential adopters. Users can browse available pets, submit adoption requests, and manage their own listings. The platform includes secure authentication, role-based features, and a responsive interface. This project helped me strengthen my skills in Next.js, Express.js, MongoDB, BetterAuth, and building real-world CRUD applications.",
-    live: "https://pethaven-woad.vercel.app",
-    code: "https://github.com/Gazi-Md-Salauddin/pethaven",
-    technologies: ["Next.js", "Express.js", "Node.js", "MongoDB", "Javascript", "BetterAuth", "JWT", "HeroUI", "Tailwind"]
   }
 ];
 
@@ -80,7 +80,7 @@ const ProjectCard = () => {
                 {project.subtitle}
               </p>
 
-              <div className="flex gap-2">
+              <div className="flex justify-end gap-2 py-4">
                 <Link href={`/all-projects/${project.id}`} className="flex items-center gap-2 bg-blue-500 rounded-lg p-2">View Details<FaArrowRight/></Link>
               </div>
 

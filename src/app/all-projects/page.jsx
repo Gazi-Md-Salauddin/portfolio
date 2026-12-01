@@ -8,7 +8,7 @@ import Image from "next/image";
 const AllProjectsPage = () => {
   return (
     <section id="projects" className="py-24 bg-[#0F172A] text-white">
-      <div className="max-w-6xl mx-auto px-6">
+      <div className="container mx-auto px-6">
 
         <h2 className="text-3xl font-bold mb-10 text-blue-400 text-center">
           All Projects

@@ -8,36 +8,36 @@ import { motion } from "framer-motion";
 import { IoIosSend } from "react-icons/io";
 
 const Contact = () => {
-  const form = useRef();
+    const form = useRef();
 
-  const sendEmail = (e) => {
-    e.preventDefault();
+    const sendEmail = (e) => {
+        e.preventDefault();
 
-    emailjs.sendForm('service_9b7sbrk', 'template_t6qgdoo', form.current, 'Gw0JwKahnPSpb7MqG')
-      .then((result) => {
-          toast('Message sent successfully',
-  {
-    icon: '👏',
-    style: {
-      borderRadius: '10px',
-      background: '#333',
-      color: '#fff',
-    },
-  }
-);
-          e.target.reset();
-      }, (error) => {
-          alert(error.text);
-          alert("");
-      });
-  };
-  
+        emailjs.sendForm('service_9b7sbrk', 'template_t6qgdoo', form.current, 'Gw0JwKahnPSpb7MqG')
+            .then((result) => {
+                toast('Message sent successfully',
+                    {
+                        icon: '👏',
+                        style: {
+                            borderRadius: '10px',
+                            background: '#333',
+                            color: '#fff',
+                        },
+                    }
+                );
+                e.target.reset();
+            }, (error) => {
+                alert(error.text);
+                alert("");
+            });
+    };
+
     return (
         <section id="contact" className="py-24 bg-[#020617] text-white">
             <motion.div initial={{ opacity: 0, y: 40 }}
-        whileInView={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.6 }}
-                    viewport={{ once: true, amount: 0.3 }} className="container mx-auto bg-white/5 border border-white/10 rounded-xl px-6 py-6">
+                whileInView={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6 }}
+                viewport={{ once: true, amount: 0.3 }} className="container mx-auto bg-white/5 border border-white/10 rounded-xl px-6 py-6">
                 <h2 className="text-xl mb-8 text-blue-400 uppercase">Contact Me</h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                     {/*Left Side*/}
@@ -69,7 +69,7 @@ const Contact = () => {
 
                             <div className="flex items-center gap-5">
                                 <div className="w-12 h-12 rounded-xl glass flex items-center justify-center">
-                                    <IoLocationOutline/>
+                                    <IoLocationOutline />
                                 </div>
                                 <div>
                                     <p className="text-xs text-muted-foreground uppercase tracking-widest">
@@ -83,8 +83,8 @@ const Contact = () => {
 
                     {/*Right Side*/}
                     <form ref={form} onSubmit={sendEmail} className="space-y-4 bg-white/5 border border-white/10 shadow-sm py-10 px-6 md:mr-6 rounded-xl">
-                        <Input required label="Name" name="name" className="w-full bg-white/5 border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-primary transition" placeholder="Enter Your Full Name" /><br/>
-                        <Input required label="Email" name="email" className="w-full bg-white/5 border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-primary transition" placeholder="Enter Your email" /><br/>
+                        <Input required label="Name" name="name" className="w-full bg-white/5 border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-primary transition" placeholder="Enter Your Full Name" /><br />
+                        <Input required label="Email" name="email" className="w-full bg-white/5 border border-white/10 rounded-xl p-4 text-white focus:outline-none focus:border-primary transition" placeholder="Enter Your email" /><br />
                         <TextArea
                             label="Message"
                             name="message"
@@ -94,7 +94,7 @@ const Contact = () => {
                         />
 
                         <Button type="submit" color="primary" className="w-full">
-                            <IoIosSend/>Send Message
+                            <IoIosSend />Send Message
                         </Button>
                     </form>
                 </div>
